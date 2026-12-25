@@ -17,7 +17,7 @@
 
 ## 🇪🇸 Sobre mí
 
-Estudiante de último semestre de **Tecnología Superior en Desarrollo de Software** en la Escuela Politécnica Nacional (ESFOT), con experiencia real en un entorno de producción gubernamental. Diseñé, construí y desplegué de forma independiente una plataforma institucional completa (Full Stack), cubriendo arquitectura, backend, frontend, seguridad e integración de sistemas.
+Estudiante de penúltimo semestre de **Tecnología Superior en Desarrollo de Software** en la Escuela Politécnica Nacional (ESFOT), con experiencia real en un entorno de producción gubernamental. Lideré el desarrollo técnico de una plataforma institucional completa (Full Stack), en coordinación con mi supervisor, cubriendo arquitectura, backend, frontend, seguridad e integración de sistemas.
 
 Me interesa el desarrollo de software con enfoque en arquitectura sólida, seguridad y sistemas que escalan sin reescribirse.
 
@@ -100,7 +100,7 @@ Ocho productos para automatizar negocios pequeños, cada uno con su propio dise�
 
 ## 🇺🇸 About me
 
-Final-semester student of the **Associate Degree in Software Development** at Escuela Politécnica Nacional (ESFOT), with hands-on experience in a real government production environment. I independently designed, built, and deployed a complete institutional platform (Full Stack), covering architecture, backend, frontend, security, and systems integration.
+Second-to-last-semester student of the **Associate Degree in Software Development** at Escuela Politécnica Nacional (ESFOT), with hands-on experience in a real government production environment. I led the technical development of a complete institutional platform (Full Stack), in coordination with my supervisor, covering architecture, backend, frontend, security, and systems integration.
 
 I'm interested in software development focused on solid architecture, security, and systems that scale without being rewritten.
 
