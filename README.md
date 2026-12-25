@@ -68,21 +68,21 @@ Ocho productos para automatizar negocios pequeños, cada uno con su propio dise�
 
 | Proyecto | Rubro | Qué resuelve | Estado |
 |---|---|---|---|
-| **Trufa** | Veterinaria y peluquería | Reserva en línea, tablero del día y carnet digital de vacunas | ![Funcional](https://img.shields.io/badge/Funcional-2EA44F?style=flat-square) |
-| **Lomito** | Peluquería canina | Precios por tamaño, agenda, tablero y agente de WhatsApp por reglas | ![Funcional](https://img.shields.io/badge/Funcional-2EA44F?style=flat-square) |
-| **Brasa** | Restaurante | Reservas, plano del salón, comandas, cocina y costeo de la carta | ![Funcional](https://img.shields.io/badge/Funcional-2EA44F?style=flat-square) |
-| **Alveo** | Clínica dental | Agenda, odontograma de demostración, presupuestos y recordatorios | ![Funcional](https://img.shields.io/badge/Funcional-2EA44F?style=flat-square) |
-| **Bancada** | Taller automotriz | Órdenes, inspección y cotización aprobada por el cliente | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
-| **Cantera** | Constructora | Unidades, avance de obra y stock de acabados por lote | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
-| **Serena** | Hotel en Galápagos | Reservas por noche, excursiones y mesa | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
-| **TurnoFlash** | Eventos en Quito | Conecta salones, locales y camareros | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
+| **[Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria)** | Veterinaria y peluquería | Reserva en línea, tablero del día y carnet digital de vacunas | ![Funcional](https://img.shields.io/badge/Funcional-2EA44F?style=flat-square) |
+| **[Lomito](https://github.com/anthony-le1/prototipo-lomito-peluqueria-canina)** | Peluquería canina | Precios por tamaño, agenda, tablero y agente de WhatsApp por reglas | ![Funcional](https://img.shields.io/badge/Funcional-2EA44F?style=flat-square) |
+| **[Brasa](https://github.com/anthony-le1/prototipo-brasa-restaurante)** | Restaurante | Reservas, plano del salón, comandas, cocina y costeo de la carta | ![Funcional](https://img.shields.io/badge/Funcional-2EA44F?style=flat-square) |
+| **[Alveo](https://github.com/anthony-le1/prototipo-alveo-clinica-dental)** | Clínica dental | Agenda, odontograma de demostración, presupuestos y recordatorios | ![Funcional](https://img.shields.io/badge/Funcional-2EA44F?style=flat-square) |
+| **[Bancada](https://github.com/anthony-le1/prototipo-bancada-taller-automotriz)** | Taller automotriz | Órdenes, inspección y cotización aprobada por el cliente | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
+| **[Cantera](https://github.com/anthony-le1/prototipo-cantera-constructora)** | Constructora | Unidades, avance de obra y stock de acabados por lote | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
+| **[Serena](https://github.com/anthony-le1/prototipo-serena-hotel-galapagos)** | Hotel en Galápagos | Reservas por noche, excursiones y mesa | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
+| **[TurnoFlash](https://github.com/anthony-le1/prototipo-turnoflash-eventos)** | Eventos en Quito | Conecta salones, locales y camareros | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
 
 - Datos separados por negocio con **Row Level Security** en PostgreSQL y roles con permisos propios.
 - Reglas críticas en la base de datos: dos reservas no pueden cruzarse, aunque lleguen al mismo tiempo.
 - Acceso con verificación en dos pasos, bloqueo de intentos y auditoría que no se puede editar, en los cuatro funcionales.
 - Integración continua en los ocho: lint, build, revisión de dependencias y pruebas de permisos.
 - Diseño documentado: colores, tipografía, animaciones y contraste según WCAG.
-- Código privado, con datos ficticios. Demostración disponible por correo.
+- Datos y marcas ficticios. Demostración disponible por correo.
 
 ### 📂 Proyectos académicos
 
@@ -151,21 +151,21 @@ Eight products to automate small businesses, each with its own design and intera
 
 | Project | Industry | What it does | Status |
 |---|---|---|---|
-| **Trufa** | Vet clinic and grooming | Online booking, daily board and digital vaccination card | ![Working](https://img.shields.io/badge/Working-2EA44F?style=flat-square) |
-| **Lomito** | Dog grooming | Size-based pricing, scheduling, daily board and rule-based WhatsApp agent | ![Working](https://img.shields.io/badge/Working-2EA44F?style=flat-square) |
-| **Brasa** | Restaurant | Bookings, floor plan, orders, kitchen screen and menu costing | ![Working](https://img.shields.io/badge/Working-2EA44F?style=flat-square) |
-| **Alveo** | Dental clinic | Scheduling, demo odontogram, quotes and reminders | ![Working](https://img.shields.io/badge/Working-2EA44F?style=flat-square) |
-| **Bancada** | Auto repair shop | Work orders, inspection and customer-approved quotes | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
-| **Cantera** | Construction company | Units, building progress and finishes stock by batch | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
-| **Serena** | Galápagos hotel | Nightly bookings, excursions and dining | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
-| **TurnoFlash** | Events in Quito | Connects venues, businesses and waiters | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
+| **[Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria)** | Vet clinic and grooming | Online booking, daily board and digital vaccination card | ![Working](https://img.shields.io/badge/Working-2EA44F?style=flat-square) |
+| **[Lomito](https://github.com/anthony-le1/prototipo-lomito-peluqueria-canina)** | Dog grooming | Size-based pricing, scheduling, daily board and rule-based WhatsApp agent | ![Working](https://img.shields.io/badge/Working-2EA44F?style=flat-square) |
+| **[Brasa](https://github.com/anthony-le1/prototipo-brasa-restaurante)** | Restaurant | Bookings, floor plan, orders, kitchen screen and menu costing | ![Working](https://img.shields.io/badge/Working-2EA44F?style=flat-square) |
+| **[Alveo](https://github.com/anthony-le1/prototipo-alveo-clinica-dental)** | Dental clinic | Scheduling, demo odontogram, quotes and reminders | ![Working](https://img.shields.io/badge/Working-2EA44F?style=flat-square) |
+| **[Bancada](https://github.com/anthony-le1/prototipo-bancada-taller-automotriz)** | Auto repair shop | Work orders, inspection and customer-approved quotes | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
+| **[Cantera](https://github.com/anthony-le1/prototipo-cantera-constructora)** | Construction company | Units, building progress and finishes stock by batch | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
+| **[Serena](https://github.com/anthony-le1/prototipo-serena-hotel-galapagos)** | Galápagos hotel | Nightly bookings, excursions and dining | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
+| **[TurnoFlash](https://github.com/anthony-le1/prototipo-turnoflash-eventos)** | Events in Quito | Connects venues, businesses and waiters | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
 
 - Data isolated per business with PostgreSQL **Row Level Security**, plus role-based permissions.
 - Critical rules live in the database: two bookings cannot overlap, even if they arrive at the same time.
 - Two-factor sign-in, login lockout and a tamper-proof audit log in the four working systems.
 - Continuous integration in all eight: lint, build, dependency audit and permission tests.
 - Documented design: colors, typography, animations and WCAG contrast.
-- Private code, using fictional data. Demo available by email.
+- Fictional data and brands. Demo available by email.
 
 ### 📂 Academic projects
 
