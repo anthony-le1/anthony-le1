@@ -56,7 +56,7 @@ Plataforma institucional en producción para la gestión de certificaciones aero
 
 ### 🧩 Proyectos propios — Sistemas web para negocios
 
-Ocho productos para automatizar negocios pequeños, cada uno con su propio diseño y su prototipo interactivo. Cuatro ya funcionan como sistema en entorno local; los otros cuatro tienen el diseño terminado y la base técnica lista.
+Diez productos para automatizar negocios pequeños, cada uno con su propio diseño y su prototipo interactivo. Cuatro ya funcionan como sistema en entorno local; otros cuatro tienen el diseño terminado y la base técnica lista, y los dos más recientes están en etapa de diseño.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -76,11 +76,13 @@ Ocho productos para automatizar negocios pequeños, cada uno con su propio dise�
 | **[Cantera](https://github.com/anthony-le1/prototipo-cantera-constructora)** | Constructora | Unidades, avance de obra y stock de acabados por lote | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
 | **[Serena](https://github.com/anthony-le1/prototipo-serena-hotel-galapagos)** | Hotel en Galápagos | Reservas por noche, excursiones y mesa | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
 | **[TurnoFlash](https://github.com/anthony-le1/prototipo-turnoflash-eventos)** | Eventos en Quito | Conecta salones, locales y camareros | ![En desarrollo](https://img.shields.io/badge/En%20desarrollo-D29922?style=flat-square) |
+| **[Almíbar](https://github.com/anthony-le1/prototipo-almibar-pedidos)** | Confiterías y panaderías | Pedido con hora de retiro, armado y pantalla de números | ![En diseño](https://img.shields.io/badge/En%20dise%C3%B1o-57606A?style=flat-square) |
+| **[Dintel](https://github.com/anthony-le1/prototipo-dintel-edificios)** | Edificios y conjuntos | Comprobantes de pago, mora, informe mensual y cuenta del vecino | ![En diseño](https://img.shields.io/badge/En%20dise%C3%B1o-57606A?style=flat-square) |
 
 - Datos separados por negocio con **Row Level Security** en PostgreSQL y roles con permisos propios.
 - Reglas críticas en la base de datos: dos reservas no pueden cruzarse, aunque lleguen al mismo tiempo.
 - Acceso con verificación en dos pasos, bloqueo de intentos y auditoría que no se puede editar, en los cuatro funcionales.
-- Integración continua en los ocho: lint, build, revisión de dependencias y pruebas de permisos.
+- Integración continua en los ocho que ya tienen código: lint, build, revisión de dependencias y pruebas de permisos.
 - Diseño documentado: colores, tipografía, animaciones y contraste según WCAG.
 - Datos y marcas ficticios. Demostración disponible por correo.
 
@@ -139,7 +141,7 @@ Institutional platform in production for managing national aeronautical certific
 
 ### 🧩 Own projects — Web systems for businesses
 
-Eight products to automate small businesses, each with its own design and interactive prototype. Four already work as full systems in a local environment; the other four have a finished design and their technical foundation in place.
+Ten products to automate small businesses, each with its own design and interactive prototype. Four already work as full systems in a local environment; four more have a finished design and their technical foundation in place, and the two newest are at the design stage.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -159,11 +161,13 @@ Eight products to automate small businesses, each with its own design and intera
 | **[Cantera](https://github.com/anthony-le1/prototipo-cantera-constructora)** | Construction company | Units, building progress and finishes stock by batch | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
 | **[Serena](https://github.com/anthony-le1/prototipo-serena-hotel-galapagos)** | Galápagos hotel | Nightly bookings, excursions and dining | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
 | **[TurnoFlash](https://github.com/anthony-le1/prototipo-turnoflash-eventos)** | Events in Quito | Connects venues, businesses and waiters | ![In development](https://img.shields.io/badge/In%20development-D29922?style=flat-square) |
+| **[Almíbar](https://github.com/anthony-le1/prototipo-almibar-pedidos)** | Confectioneries and bakeries | Orders with a pickup time, assembly board and number display | ![In design](https://img.shields.io/badge/In%20design-57606A?style=flat-square) |
+| **[Dintel](https://github.com/anthony-le1/prototipo-dintel-edificios)** | Residential buildings | Payment receipts, late fees, monthly report and resident account | ![In design](https://img.shields.io/badge/In%20design-57606A?style=flat-square) |
 
 - Data isolated per business with PostgreSQL **Row Level Security**, plus role-based permissions.
 - Critical rules live in the database: two bookings cannot overlap, even if they arrive at the same time.
 - Two-factor sign-in, login lockout and a tamper-proof audit log in the four working systems.
-- Continuous integration in all eight: lint, build, dependency audit and permission tests.
+- Continuous integration in the eight that already have code: lint, build, dependency audit and permission tests.
 - Documented design: colors, typography, animations and WCAG contrast.
 - Fictional data and brands. Demo available by email.
 
